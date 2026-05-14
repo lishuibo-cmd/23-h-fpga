@@ -1,0 +1,15 @@
+# Vivado generated directories
+.Xil/
+ad9248.cache/
+ad9248.gen/
+ad9248.hw/
+ad9248.ip_user_files/
+ad9248.runs/
+ad9248.sim/
+
+# Vivado logs
+*.jou
+*.log
+*.backup.jou
+*.backup.log
+*.dcp
